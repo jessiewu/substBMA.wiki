@@ -12,6 +12,14 @@ You can easily install this package via BEAUti's built-in package manager. To do
 
 1. Start BEAUti
 2. From the *File* menu, select *Manage packages*.
-3. Find "substBMA" in the list of packages shown, select it and then click "Install/Upgrade":
+3. Find "substBMA" in the list of packages shown, select it and then click _Install/Upgrade_:
 
 (Note that the actual version of substBMA may differ from the version shown in the figure.  This is normal.)
+
+Finall, _restart BEAUti_. This is very important. Strange behaviour will result if you do not restart the program.
+
+# Setting up the analysis using BEAUti
+
+## Loading the Template
+
+From the _File_ menu, select _Template_ and then choose _substBMA_:
