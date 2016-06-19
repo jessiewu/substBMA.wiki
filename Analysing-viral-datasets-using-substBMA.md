@@ -16,7 +16,7 @@ You can easily install this package via BEAUti's built-in package manager. To do
 
 (Note that the actual version of substBMA may differ from the version shown in the figure.  This is normal.)
 
-Finall, _restart BEAUti_. This is very important. Strange behaviour will result if you do not restart the program.
+Finall, **restart BEAUti**. This is very important. Strange behaviour will result if you do not restart the program.
 
 # Setting up the analysis using BEAUti
 
