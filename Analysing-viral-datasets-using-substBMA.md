@@ -2,6 +2,8 @@
 
 In this tutorial, we will use the BEAST 2 package [substBMA](http://github.com/jessiewu/substBMA) to perform a Bayesian phylogenetic analysis of a human respiratory syncytial virus subgroup A (RSVA) dataset ([Zlateva et al., 2005](http://dx.doi.org/10.1128/JVI.79.14.9157-9167.2005)) using Bayesian Model Averaging to accommodate per-site variation in substitution model and clock rate.
 
+Be aware that the GUI interface for this model is still under heavy development and is at this point quite fragile.  Please take care to follow the steps of this tutorial very closely, as small changes in the order of the steps can currently have devastating consequences.  (We are working hard to remedy this.)
+
 ## Software Requirements
 
 In order to proceed, ensure you have the latest version (currently 2.4) of [BEAST 2](http://beast2.org) installed. To analyze the inference results you'll also need a recent versions of [Tracer](http://tree.bio.ed.ac.uk/software/tracer/) and [R](https://www.r-project.org/).
