@@ -1,0 +1,3 @@
+# Introduction
+
+In this tutorial, we will use the BEAST 2 package [substBMA](http://github.com/jessiewu/substBMA) to perform a Bayesian phylogenetic analysis of a human respiratory syncytial virus subgroup A (RSVA) dataset ([Zlateva et al., 2005](http://dx.doi.org/10.1128/JVI.79.14.9157-9167.2005)) using Bayesian Model Averaging to accommodate per-site variation in substitution model and clock rate.
