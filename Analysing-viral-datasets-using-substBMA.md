@@ -85,7 +85,6 @@ Once this file is loaded, your BEAUti screen should look something like the foll
 
 ## Setting up dates
 
-
 Once the data is loaded, the next step is to specify the times at which the sequences were sampled:
 
 1. Select the "Tip Dates" panel.
@@ -106,3 +105,16 @@ of the table contains "heights" (times before most recent sample) calculated fro
 times:
 
 [[images/tipDates.png]]
+
+## Defining the clock model
+
+For this analysis we assume a strict clock. Since our data is
+non-contemporaneous, the default behaviour of BEAUti is to estimate
+the value of the `clock.rate` parameter.  In substBMA, however, the clock information
+is contained in rates generated as part of the Dirichlet process prior. The `clock.rate`
+parameter then gives a rate relative to these values. Estimating this multiplier is
+statistically impossible, as it has no impact on our model.
+
+To avoid estimating the `clock.rate` parameter, open the *Mode* menu and
+uncheck the "Automatic set clock rate" option: 
+[[images/ClockNoAuto.png]]
