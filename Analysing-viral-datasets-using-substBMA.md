@@ -49,7 +49,8 @@ From the _File_ menu, select _Template_ and then choose _substBMA_:
 
 ## Loading the data
 
-Once the template is loaded, we can load in our example sequence data. In our case, this data
+Once the template is loaded, we can load in our example sequence data. In our
+case, this data is an alignment of 35 RSAV G genes, each 629 sites long.  This
 is stored in a FASTA file, the first few lines of which look like this:
 
     >NYCH09@93_1993.0
@@ -67,3 +68,8 @@ underscore-delimited tuple. The first element of each triple is a unique
 ID for the sequence, while the third is the time at which it was sampled
 measured in calendar years or fractions thereof. (The ellipses are not in the
 file, but are used here to indicate that sequence has been truncated.)
+
+To access this file, first open the *File* menu and select *Set working dir*. Then, from the
+submenu that appears, select *substBMA*.
+
+[[images/setWD.png]]
