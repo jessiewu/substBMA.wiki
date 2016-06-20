@@ -157,4 +157,4 @@ the constant population size will be jointly estimated, so an additional entry
 giving he default 1/X prior for this parameter will appear once your selection
 is made.  The Priors panel should now look like this:
 
-
+[[images/priors.png]]
