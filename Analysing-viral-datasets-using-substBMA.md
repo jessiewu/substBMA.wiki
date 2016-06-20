@@ -194,6 +194,11 @@ instructions.)
 To run to completion, the anlysis we've set up here should take approximately
 20 minutes.
 
+**If for some reason you have trouble running BEAST on the computer you are using
+for the tutorial or if anything else goes wrong, you can
+[download the final log files](rsva_example_results.zip)
+and use them to complete the tutorial.**
+
 # Analysing the results
 
 The results of the substBMA analysis consist of the following files:
