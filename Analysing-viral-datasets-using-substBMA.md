@@ -50,7 +50,7 @@ From the _File_ menu, select _Template_ and then choose _substBMA_:
 ## Loading the data
 
 Once the template is loaded, we can load in our example sequence data. In our
-case, this data is an alignment of 35 RSAV G genes, each 629 sites long.  This
+case, this data is an alignment of 35 RSVA G genes, each 629 sites long.  This
 is stored in a FASTA file, the first few lines of which look like this:
 
     >NYCH09@93_1993.0
@@ -71,5 +71,14 @@ file, but are used here to indicate that sequence has been truncated.)
 
 To access this file, first open the *File* menu and select *Set working dir*. Then, from the
 submenu that appears, select *substBMA*.
-
 [[images/setWD.png]]
+(This step is not required when loading your own data.)
+
+To load the file, open the *File* menu and select *Import alignment*. This will
+open a file selection dialog box. The example RSVA sequence data file is named
+`rsav.fna`. Assuming you have followed the previous step to set the working
+directory, this can be found in the `rsva/` subdirectory of the `examples/`
+directory shown when the file selection dialog box appears.
+
+Once this file is loaded, your BEAUti screen should look something like the following:
+[[images/dataLoaded.png]]
