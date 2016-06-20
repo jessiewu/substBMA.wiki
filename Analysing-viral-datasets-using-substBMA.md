@@ -108,12 +108,13 @@ times:
 
 ## Defining the clock model
 
-For this analysis we assume a strict clock. Since our data is
-non-contemporaneous, the default behaviour of BEAUti is to estimate
-the value of the `clock.rate` parameter.  In substBMA, however, the clock information
-is contained in rates generated as part of the Dirichlet process prior. The `clock.rate`
-parameter then gives a rate relative to these values. Estimating this multiplier is
-statistically impossible, as it has no impact on our model.
+Select the "Clock Model" panel.  For this analysis we assume a strict clock.
+Since our data is non-contemporaneous, the default behaviour of BEAUti is to
+estimate the value of the `clock.rate` parameter.  In substBMA, however, the
+clock information is contained in rates generated as part of the Dirichlet
+process prior. The `clock.rate` parameter then gives a rate relative to these
+values. Estimating this multiplier is statistically impossible, as it has no
+impact on our model.
 
 To avoid estimating the `clock.rate` parameter, open the *Mode* menu and
 uncheck the "Automatic set clock rate" option:
@@ -123,3 +124,15 @@ uncheck the "Automatic set clock rate" option:
 Then, uncheck the estimate checkbox. The Clock Model panel should now look like this:
 
 [[images/ClockModel.png]]
+
+## Adjusting priors
+
+In the "Priors" panel, we can adjust the prior distributions which will be
+placed on the various parameters of our model.
+
+Firstly, open the drop-down menu to the right of "Tree.t:rsva".  These are the
+available prior distributions that can be placed on the tree itself.  The
+default "Yule Model" is applicable only to contemporaneous datasets. Instead,
+select the "Coalescent Constant Population" prior.  This will place a simple
+coalescent prior on the tree, under the assumption of a fixed population size.
+
