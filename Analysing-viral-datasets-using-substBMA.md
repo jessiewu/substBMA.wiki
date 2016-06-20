@@ -202,4 +202,31 @@ The results of the substBMA analysis consist of the following files:
 * `rsva.trees` - the "tree" log file, consisting of Newick representations of sampled trees, and
 * `rsva_*.log` - files recording the substitution model and rate variation induced by the DPP.
 
-## Parameter log file analysis
+## Trace log file analysis
+
+The trace or parameter log file contains many of the useful results of a BEAST
+analysis. Because it usually includes a wide variety of summary statistics of
+the MCMC state, it is also often used to help judge the health of the MCMC
+chain as a whole.
+
+We view the results contained in this file using the program
+[Tracer](http://tree.bio.ed.ac.uk/software/tracer/). To do this, start Tracer
+and then press the "+" button in the top-left hand corner of the window (under
+"Trace files"). Select hte log file for this analysis (`rsva.log`) from the
+file selection dialog box.  The "Traces" table will then be populated with
+parameters and summary staticstics corresponding to our substBMA analysis.
+
+Of particular importance in our case is the `dpValuable` parameter.  This is
+the number of distinct substitution models active for each sampled state of the
+MCMC chain. Clicking this parameter and selecting the "Marginal Prob
+Distribution" panel on the right results in the following posterior
+distribution for number of different site models needed to explain the data:
+
+[[images/tracer.png]]
+
+Note that many of the ESS values are still less than 200 - the arbitrary
+threshold for acceptability. If this analysis were part of a serious study you
+would want to run the chain for another few million iterations to improve
+these. (In BEAST 2, analyses can be resumed - the samples you've already
+acquired will not be wasted.) For the purposes of this tutorial, however, these
+values are acceptible.
