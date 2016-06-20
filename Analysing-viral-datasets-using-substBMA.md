@@ -185,3 +185,21 @@ Enter a useful filename.  For this analysis, something like "rsva.xml" would be
 appropriate.  BEAUti will automatically append ".xml" ot the file name you specify.
 
 # Running the analysis using BEAST
+
+To run the analysis, simply start BEAST 2 in the manner appropriate for your
+platform, then select the file you generated in the last section as the input
+file. (Refer to the documentation provided at www.beast2.org for detailed
+instructions.)
+
+To run to completion, the anlysis we've set up here should take approximately
+20 minutes.
+
+# Analysing the results
+
+The results of the substBMA analysis consist of the following files:
+
+* `rsva.log` - the "trace" log file, consisting of sampled parameter values,
+* `rsva.trees` - the "tree" log file, consisting of Newick representations of sampled trees, and
+* `rsva_*.log` - files recording the substitution model and rate variation induced by the DPP.
+
+## Parameter log file analysis
