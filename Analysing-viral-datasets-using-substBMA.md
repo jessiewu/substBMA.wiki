@@ -44,3 +44,5 @@ result if you do not restart the program.
 ## Loading the Template
 
 From the _File_ menu, select _Template_ and then choose _substBMA_:
+
+[[images/template.png]]
