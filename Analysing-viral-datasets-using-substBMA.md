@@ -82,3 +82,27 @@ directory shown when the file selection dialog box appears.
 
 Once this file is loaded, your BEAUti screen should look something like the following:
 [[images/dataLoaded.png]]
+
+## Setting up dates
+
+
+Once the data is loaded, the next step is to specify the times at which the sequences were sampled:
+
+1. Select the "Tip Dates" panel.
+2. Check the "use tip dates" checkbox.
+3. Click the "Guess" button at the top-right of the panel. This opens a dialog
+   that allows sample times to be loaded from a file or inferred (guessed) from
+   the sequence labels.
+4. Because the times are included as the last element of the
+   underscore-delimited double in the header, the default behaviour of using
+   everything after the first underscore is fine, so you don't need to change
+   anything.
+
+[[images/guessTipDates.png]]
+
+After clicking "OK" you should find that the tip date table is populated with
+times that match those in the sequence headers, and that the last column
+of the table contains "heights" (times before most recent sample) calculated from the
+times:
+
+[[images/tipDates.png]]
