@@ -46,3 +46,24 @@ result if you do not restart the program.
 From the _File_ menu, select _Template_ and then choose _substBMA_:
 
 [[images/template.png]]
+
+## Loading the data
+
+Once the template is loaded, we can load in our example sequence data. In our case, this data
+is stored in a FASTA file, the first few lines of which look like this:
+
+    >NYCH09@93_1993.0
+    ACCTCACCCAGAATCCCCAGCTTGGAATCAGCTTCTCCAATCTGTCCGAAACT...
+    >SE05@91_1991.0
+    ACCTCACCCAGGATCCCCAGCTTGGAATCAGCTTCTCCAATCTGTCTGAAACT...
+    >BE11600@94_1994.0
+    ACCTGACCCAGAATCCCCAGCTTGGAATCAGCTTCTTCAATCTGTCTGGAACT...
+    >BE15471@97_1997.0
+    ACCTGACCCAGAATCCCCAGCTTGAAATCAGCTTCTTCAATCTGTCTGGAACT...
+
+The lines beginning with ">" are labels for the sequences immediately following.  In general
+these labels have no special format, but in this file each label is a
+underscore-delimited tuple. The first element of each triple is a unique
+ID for the sequence, while the third is the time at which it was sampled
+measured in calendar years or fractions thereof. (The ellipses are not in the
+file, but are used here to indicate that sequence has been truncated.)
