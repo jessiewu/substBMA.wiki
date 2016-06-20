@@ -223,9 +223,10 @@ parameters and summary statistics corresponding to our substBMA analysis.
 
 Of particular importance in our case is the `dpValuable` parameter.  This is
 the number of distinct substitution models active for each sampled state of the
-MCMC chain. Clicking this parameter and selecting the "Marginal Prob
-Distribution" panel on the right results in the following posterior
-distribution for number of different site models needed to explain the data:
+MCMC chain. Clicking this parameter, toggling the "Type" to "I" (integer) and
+selecting the "Marginal Prob Distribution" panel on the right results in the
+following posterior distribution for number of different site models needed
+to explain the data:
 
 [[images/tracer.png]]
 
@@ -285,5 +286,5 @@ size. In our case we have a posterior over the single constant population size
 parameter, but more sophisticated analyses may also involve posteriors over
 time-dependent population size functions (e.g. the Bayesian Skyline Plot
 model).  As such analyses are discussed in detail
-[elsewhere](http://www.beast2.org/tutorials) we will describe them further
+[elsewhere](http://www.beast2.org/tutorials) we will not describe them further
 here.
