@@ -282,6 +282,3 @@ time-dependent population size functions (e.g. the Bayesian Skyline Plot
 model).  As such analyses are discussed in detail
 [elsewhere](http://www.beast2.org/tutorials) we will describe them further
 here.
-
-is not really of interest in our case, as the focus of this tutorial is the inference of site-to-site substitution model variation.  However, 
-
