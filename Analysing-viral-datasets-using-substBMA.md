@@ -128,7 +128,16 @@ Then, uncheck the estimate checkbox. The Clock Model panel should now look like 
 ## Adjusting priors
 
 In the "Priors" panel, we can adjust the prior distributions which will be
-placed on the various parameters of our model.
+placed on the various parameters of our model. In our particular case we
+will only adjust the prior placed on the tree, 
+
+* Dirichlet process scale parameter `dirichlete.scale`.
+* Hyperpriors for the mean and precision parameters `mvn.mean` and
+  `mvn.precision` of the multivariate normal used as the base distribution for
+  the Dirichlet process prior on the model parameters.
+* Hyperpriors for the mean and precision parameters `lnorm.mean` and
+  `lnorm.precision` of the lognormal used as the base distribution for the
+  Dirichlet process prior on the mean clock rates.
 
 Firstly, open the drop-down menu to the right of "Tree.t:rsva".  These are the
 available prior distributions that can be placed on the tree itself.  The
