@@ -116,5 +116,10 @@ parameter then gives a rate relative to these values. Estimating this multiplier
 statistically impossible, as it has no impact on our model.
 
 To avoid estimating the `clock.rate` parameter, open the *Mode* menu and
-uncheck the "Automatic set clock rate" option: 
+uncheck the "Automatic set clock rate" option:
+
 [[images/ClockNoAuto.png]]
+
+Then, uncheck the estimate checkbox. The Clock Model panel should now look like this:
+
+[[images/ClockModel.png]]
