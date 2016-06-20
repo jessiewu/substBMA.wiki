@@ -128,10 +128,12 @@ Then, uncheck the estimate checkbox. The Clock Model panel should now look like 
 ## Adjusting priors
 
 In the "Priors" panel, we can adjust the prior distributions which will be
-placed on the various parameters of our model. In our particular case we
-will only adjust the prior placed on the tree, 
+placed on the various parameters of our model. These include not only the tree prior (by
+default a Yule model) and priors on the tree model parameters, but also priors relevant
+to the Dirichlet process model used by substBMA. From top to bottom, these
+are:
 
-* Dirichlet process scale parameter `dirichlete.scale`.
+* The Dirichlet process scale parameter `dirichlete.scale`.
 * Hyperpriors for the mean and precision parameters `mvn.mean` and
   `mvn.precision` of the multivariate normal used as the base distribution for
   the Dirichlet process prior on the model parameters.
@@ -139,9 +141,20 @@ will only adjust the prior placed on the tree,
   `lnorm.precision` of the lognormal used as the base distribution for the
   Dirichlet process prior on the mean clock rates.
 
-Firstly, open the drop-down menu to the right of "Tree.t:rsva".  These are the
-available prior distributions that can be placed on the tree itself.  The
-default "Yule Model" is applicable only to contemporaneous datasets. Instead,
-select the "Coalescent Constant Population" prior.  This will place a simple
-coalescent prior on the tree, under the assumption of a fixed population size.
+The default substBMA priors are appropriate for RNA virus data sets (for details
+refer to the [substBMA paper](http://dx.doi.org/10.1093/molbev/mss258)) so we
+will not modify them here.
+
+The default tree prior is not appropriate for our purpose: the Yule model is
+not applicable to serially sampled data. Instead, we will use a coalescent model
+with a constant population size assumption.  (If we desired, we could also choose
+a Bayesian Skyline Plot tree prior and jointly infer population size dynamics, but
+this is beyond the scope of this tutorial.)
+
+To change the tree prior, simply open the drop-down menu to the right of
+"Tree.t:rsva" and select the "Coalescent Constant Population" prior. By default
+the constant population size will be jointly estimated, so an additional entry
+giving he default 1/X prior for this parameter will appear once your selection
+is made.  The Priors panel should now look like this:
+
 
