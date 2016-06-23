@@ -36,7 +36,7 @@ do this, follow these steps:
 (Note that the actual version of substBMA may differ from the version shown in
 the figure.  This is normal.)
 
-Finall, **restart BEAUti**. This is very important. Strange behaviour will
+Finally, **restart BEAUti**. This is very important. Strange behaviour will
 result if you do not restart the program.
 
 # Setting up the analysis using BEAUti
@@ -63,9 +63,8 @@ is stored in a FASTA file, the first few lines of which look like this:
     ACCTGACCCAGAATCCCCAGCTTGAAATCAGCTTCTTCAATCTGTCTGGAACT...
 
 The lines beginning with ">" are labels for the sequences immediately following.  In general
-these labels have no special format, but in this file each label is a
-underscore-delimited tuple. The first element of each triple is a unique
-ID for the sequence, while the third is the time at which it was sampled
+these labels have no special format, but in this file each label has two pieces of information separated by an underscore. The first of these is a unique
+ID for the sequence, while the second is the time at which it was sampled
 measured in calendar years or fractions thereof. (The ellipses are not in the
 file, but are used here to indicate that sequence has been truncated.)
 
@@ -162,7 +161,7 @@ is made.  The Priors panel should now look like this:
 ## MCMC settings
 
 In the MCMC panel, we can adjust the number of steps to use in the MCMC chain
-that will be used to sample from the joint posterior over multi-type trees and
+that will be used to sample from the joint posterior over the tree and
 all of the model parameters. In this case, we will use the default of 10
 million steps.
 
