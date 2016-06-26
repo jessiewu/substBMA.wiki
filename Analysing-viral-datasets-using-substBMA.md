@@ -21,7 +21,7 @@ with a fixed number of nucleotides).  A certain degree of site-to-site
 heterogeneity is permitted in the expected rate of these substitutions (clock
 rate) via the invariant sites and Gamma-distributed rate variation mechanisms,
 but the model (GTR, HKY, etc and parameters) remains fixed.  The substBMA model, on the other
-hand, allows sites to have its own clock rate and *substitution model*.
+hand, allows each site to have its own clock rate and *substitution model*.
 
 The prior substBMA places on the substitution model and the clock rate for each site is a
 Dirichlet Process prior (DPP). A sample from this prior (constituting a model
