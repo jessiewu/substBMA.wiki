@@ -13,6 +13,39 @@ and is at this point quite fragile.  Please take care to follow the steps of
 this tutorial very closely, as small changes in the order of the steps can
 currently have devastating consequences.  (We are working hard to remedy this.)
 
+## Background
+
+In usual BEAST phylogenetic analyses, the model for the molecular substitution
+process is fixed across each partition (where a partition is a single alignment
+with a fixed number of nucleotides).  A certain degree of site-to-site
+heterogeneity is permitted in the expected rate of these substitutions (clock
+rate) via the invariant sites and Gamma-distributed rate variation mechanisms,
+but the model (GTR, HKY, etc and parameters) remains fixed.  The substBMA model, on the other
+hand, allows sites to have its own clock rate and *substitution model*.
+
+The prior substBMA places on the substitution model and the clock rate for each site is a
+Dirichlet Process prior (DPP). A sample from this prior (constituting a model
+specification for each site) can be drawn as follows:
+
+1. The model for the first site (i.e. GTR, HKY, etc and parameters) is chosen
+   from a "base distribution".
+2. With a certain probability depending on a "concentration parameter", the
+   model of the next site is either chosen to be the same as the previous site
+   or is itself drawn anew from the base distribution".
+3. Step 2 is repeated until a model for all sites is specified.
+
+The prior on the substitution models assigned to each site therefore depends on both
+the base distribution and the concentration parameter.
+
+SubstBMA actually offers two different variations on this model: in the first
+(the only one currently available via the BEAUti interface) the clock rate and
+the substitution model (with parameters) are governed by a single compound DPP.
+In the second, the clock rate and substitution model are governed by
+independent DPPs.
+
+In either case, the approach substBMA uses allows one to produce a posterior
+distribution over the models best associated with each site.
+
 ## Software Requirements
 
 In order to proceed, ensure you have the latest version (currently 2.4) of
