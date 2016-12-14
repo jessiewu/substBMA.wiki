@@ -11,7 +11,11 @@ rate.
 Be aware that the GUI interface for this model is still under heavy development
 and is at this point quite fragile.  Please take care to follow the steps of
 this tutorial very closely, as small changes in the order of the steps can
-currently have devastating consequences.  (We are working hard to remedy this.)
+currently have devastating consequences.
+
+It is also the case that the current GUI interface can only produce XMLs appropriate
+for analyzing **non-contemporaneous** data sets such as the serially sampled viral
+sequences studied in this tutorial.   We are working hard to remedy these issues.
 
 ## Background
 
